@@ -1,41 +1,51 @@
-def show_age(name,age):
-    print(f"{name} is {age} years old.")
-show_age("Faraz",25)    
+# def show_age(name,age):
+#     print(f"{name} is {age} years old.")
+# show_age("Faraz",25)    
 
 # <----------------------->
 
-def show_age(name="Faraz",age=25):
-    print(f"{name} is {age} years old.")
-show_age()    
+# def show_age(name="Faraz",age=25):
+#     print(f"{name} is {age} years old.")
+# show_age()    
 
-# <--------------------------->
-# In this case default value will not run.
-def show_age(name="Faraz",age=25):
-    print(f"{name} is {age} years old.")
-show_age("Ali",26)    
-show_age()
-show_age()
+# # <--------------------------->
+# # In this case default value will not run.
+# def show_age(name="Faraz",age=25):
+#     print(f"{name} is {age} years old.")
+# show_age("Ali",26)    
+# show_age()
+# show_age()
 
 # <----------------------------->
 # write a function or program that indicate the Vowels and Consonents.
-def func_vo_conl(userInput):
-    vowels = "aeiouAEIOU"
+# def func_vo_conl(userInput):
+#     vowels = "aeiouAEIOU"
 
-    # initialize variables
-    count_vowels = 0
-    count_consonants = 0
+#     # initialize variables
+#     count_vowels = 0
+#     count_consonants = 0
 
-    for char in userInput:
-        if char.isalpha():
-            if char in vowels:
-                count_vowels+=1
-            else:
-                count_consonants+=1
-    return count_vowels,count_consonants
-vowels,consonants = func_vo_conl("Malik Faraz")  
-print(f"This string has {vowels} vowels  and {consonants} consonants.")              
-
-
+#     for char in userInput:
+#         if char.isalpha():
+#             if char in vowels:
+#                 count_vowels+=1
+#             else:
+#                 count_consonants+=1
+#     return count_vowels,count_consonants
+# vowels,consonants = func_vo_conl("Malik Faraz")  
+# print(f"This string has {vowels} vowels  and {consonants} consonants.")              
 
 
-
+# <--------------------->
+data = "hello"
+if not data:
+    print("Empty")
+else:
+    print("Not empty")   
+# <------------------------------------->
+# not data means if certain conditions meet true like "",[],{},(),0,None,False.
+data = ""
+if not data:
+    print("Empty")
+else:
+    print("Not empty")
