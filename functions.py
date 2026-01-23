@@ -49,3 +49,12 @@ if not data:
     print("Empty")
 else:
     print("Not empty")
+# <----------------------------->
+# Keyword only arguments.
+
+def create_user(*, username, age):
+    print("Username:", username)
+    print("Age:", age)
+
+create_user(username="Ali", age=25)   # ✅
+create_user("Ali", 25)                # ❌ Error 
