@@ -66,3 +66,14 @@ def my_function(a, b, /, *, c, d):
 
 result = my_function(5, 10, c = 15, d = 20)
 print(result)
+# <---------------------------------------->
+
+def func(*kids):
+    print(f"the youngest child is {kids[2]}.")
+result=func("Anjum","Ayan","Huraira","Ali")
+print(result)    
+# <-------------------------------------------->
+# *args and **kwargs 
+# *arg give output in tupple while 
+# **kwargs will return output in dict.
+# <--------------------------------------------->
