@@ -57,4 +57,12 @@ def create_user(*, username, age):
     print("Age:", age)
 
 create_user(username="Ali", age=25)   # ✅
-create_user("Ali", 25)                # ❌ Error 
+create_user("Ali", 25)                # ❌ Error
+
+# <----------------------------------->
+# Combining Positional-Only and Keyword-Only
+def my_function(a, b, /, *, c, d):
+  return a + b + c + d
+
+result = my_function(5, 10, c = 15, d = 20)
+print(result)
